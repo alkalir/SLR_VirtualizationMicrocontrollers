@@ -42,7 +42,9 @@ The three papers with `EX4` (IDs 18, 180 and 354) are also listed in STAGE 4.2, 
 
 ## STAGE 4.2 — Full-Text Analysis Against EX1–EX10
 
-The 65 papers that survived the EX10 pre-screening are read in full and independently evaluated by the two reviewers against **all** exclusion criteria (EX1–EX10) and inclusion criteria (IN1–IN7). The final decision on each paper is reconciled through discussion and recorded in the `Final Opinion` column of `STAGE4_2_FullText_Analysis.xlsx`.
+The 65 papers that survived the EX10 pre-screening (62 with the keyword check passed, plus the 3 papers whose full text could not be obtained, EX4) are read in full and independently evaluated by the two reviewers (Reviewer 1 and Reviewer 2) against **all** exclusion criteria (EX1–EX10) and inclusion criteria (IN1–IN7). The final decision on each paper is reconciled through discussion and recorded in the `Final Opinion` column of `STAGE4_2_FullText_Analysis.xlsx`.
+
+In the columns `Reviewer 1`, `Reviewer 2` and `Final Opinion`, a red cell contains the code(s) of the exclusion criterion applied (e.g., `EX8`, or `EX8, EX9` when more than one applies), while a green cell, left empty, means that the paper is included. The free-text motivations given by the reviewers are in the columns `Reviewer 1 rationale` and `Reviewer 2 rationale`, at the end of the table.
 
 Each row is additionally annotated with the `Paper excluded, but keep it for snowballing` column: papers that are excluded from the primary-study set but are still considered relevant seed papers for the snowballing procedure of STAGE 5 are flagged with ✓ in this column.
 
@@ -50,8 +52,8 @@ Each row is additionally annotated with the `Paper excluded, but keep it for sno
 
 | Final Opinion | Meaning | Papers |
 |---------------|---------|-------:|
-| 🟢 **Green** | **Included as primary study** — the paper satisfies all inclusion criteria and none of the exclusion criteria | **11** |
-| 🔴 **Red** | **Excluded** — the paper fails one or more exclusion criteria | 54 |
+| 🟢 empty | **Included as primary study** — the paper satisfies all inclusion criteria and none of the exclusion criteria | **11** |
+| 🔴 code(s) `EXn` | **Excluded** — the paper fails one or more exclusion criteria | 54 |
 | **Total** | | **65** |
 
 ### Exclusion breakdown for STAGE 4.2
@@ -60,10 +62,15 @@ The 54 red papers are excluded for the following reasons (a paper can be exclude
 
 | Exclusion Criterion | Meaning | Papers |
 |---------------------|---------|-------:|
-| EX8 | Does not address virtualization  | 31 |
-| EX9 | Virtualization not targets microcontrollers (e.g. MMU-based, cloud, application processors) | 15 |
+| EX8 | Does not focus on virtualization | 33 |
+| EX9 | Does not focus on MCU-based systems (e.g., MMU-based, cloud, application processors) | 14 |
 | EX2 | Secondary studies, tutorials, editorials | 4 |
-| EX7 | CS article out of the SLR topic | 3 |
+| EX7 | Does not address virtualization in the context of MCU-based mixed-criticality systems | 3 |
+| EX4 | Full text not available | 3 |
+
+### Inter-rater agreement
+
+Cohen's kappa on the decisions of the two reviewers in STAGE 4.2 (65 papers; categories: excluded, maybe, included) is 0.95, with an observed agreement of 98.5% (64 of 65 papers). The only disagreement is paper 138, which Reviewer 1 marked as maybe and Reviewer 2 as included; the final decision is included.
 
 ## Papers Kept for Snowballing
 
