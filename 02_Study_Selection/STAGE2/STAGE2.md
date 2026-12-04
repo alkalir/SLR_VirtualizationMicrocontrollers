@@ -1,6 +1,6 @@
 # STAGE 2 — Semi-Automatic Filtering (Deduplication and Consolidation)
 
-**Input**: 5,364 articles (from STAGE 1)
+**Input**: 5,363 articles (from STAGE 1)
 **Output**: 637 articles (input of STAGE 3)
 **Criteria applied**: EX2, EX3, EX5, EX6, EX7
 
@@ -17,7 +17,7 @@ The process is split into **two sub-steps**:
 
 | Sub-step | File | Input | Output | Notes |
 |----------|------|------:|-------:|-------|
-| STAGE 2.1 — Automatic deduplication (EX5) | `STAGE2_1_EX5.xlsx` | 5,364 | **3,384** | 1,980 cross-database duplicates removed |
+| STAGE 2.1 — Automatic deduplication (EX5) | `STAGE2_1_EX5.xlsx` | 5,363 | **3,384** | 1,979 cross-database duplicates removed |
 | STAGE 2.2 — Manual filtering (EX2, EX3, EX5, EX6, EX7) | `STAGE2_2_EX2_EX3_EX7.xlsx` | 3,384 | **637** | See color legend and exclusion breakdown below |
 
 ### STAGE 2.2 — Exclusion breakdown
@@ -61,3 +61,4 @@ Starting from STAGE 2.2, each row is highlighted with a background color that en
 ## Next Step
 
 The 637 articles kept at the end of STAGE 2 (green + yellow) are the input of **STAGE 3**, where each paper is screened by reading its title, abstract, and introduction, and the remaining exclusion criteria (EX2–EX5 and EX7–EX9) are applied.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

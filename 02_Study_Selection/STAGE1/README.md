@@ -3,7 +3,7 @@
 **Goal**: Execute the base search query on each selected digital library and collect the full list of candidate articles after applying the database-native filters.
 
 **Input**: base query defined in `../../01_Queries/`
-**Output**: **5,364** articles across 5 digital libraries → input of STAGE 2
+**Output**: **5,363** articles across 5 digital libraries → input of STAGE 2
 
 ## Description
 
@@ -28,12 +28,12 @@ The five digital libraries used for the search, together with the filtering pipe
 
 | # | Digital Library | No filters | Filtering pipeline | Final (after filters) |
 |---|-----------------|-----------:|--------------------|----------------------:|
-| 1 | IEEE Xplore      | 2,107 | EX1 | **1,526** |
+| 1 | IEEE Xplore      | 2,107 | EX1 | **1,525** |
 | 2 | ACM Digital Library | 441 | EX1 | **312** |
 | 3 | Scopus           | 3,769 | EX1 (2,697) → EX6/subject area (1,693) → EX3/language (1,672) | **1,672** |
 | 4 | Web of Science   | 2,332 | EX1 (1,690) → EX3/language (1,673) | **1,673** |
 | 5 | ScienceDirect    | 2,029 | EX1 (2,015) → EX6/subject area (397) → EX2/article type (376) → additional EX6 refinement (181) | **181** |
-|   | **TOTAL**        | **10,678** |  | **5,364** |
+|   | **TOTAL**        | **10,678** |  | **5,363** |
 
 > **Note on criterion labels.** The per-database pipeline uses labels that match the global exclusion criteria defined in `../README.md`. Depending on the database, a single native filter may implement a different criterion: e.g., in Scopus the "subject area = Computer Science" filter corresponds to EX6, and the "language = English" filter corresponds to EX3.
 
@@ -47,12 +47,12 @@ This folder contains the raw exports obtained from each digital library after ap
 
 | File | Digital Library | Articles |
 |------|-----------------|---------:|
-| `IEEE_Xplore_STAGE1_Results.csv` | IEEE Xplore | 1,526 |
+| `IEEE_Xplore_STAGE1_Results.csv` | IEEE Xplore | 1,525 |
 | `ACM_STAGE1_Results.csv` | ACM Digital Library | 312 |
 | `Scopus_STAGE1_Results.csv` | Scopus | 1,672 |
 | `WebOfScience_STAGE1_Results.xls` | Web of Science | 1,673 |
 | `ScienceDirect__STAGE1_Results.csv` | ScienceDirect | 181 |
-|  | **Total** | **5,364** |
+|  | **Total** | **5,363** |
 
 ## Related Documents
 
@@ -63,4 +63,4 @@ This folder contains the raw exports obtained from each digital library after ap
 
 ## Next Step
 
-The 5,364 articles exported in this folder are the input of **STAGE 2**, where the separate per-database lists are consolidated, duplicates across databases are removed (EX5), and remaining non-CS / non-topical / non-English / non-primary-study records are filtered out (EX2, EX3, EX6, EX7).
+The 5,363 articles exported in this folder are the input of **STAGE 2**, where the separate per-database lists are consolidated, duplicates across databases are removed (EX5), and remaining non-CS / non-topical / non-English / non-primary-study records are filtered out (EX2, EX3, EX6, EX7).
