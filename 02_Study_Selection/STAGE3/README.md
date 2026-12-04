@@ -50,7 +50,7 @@ When the two reviewers disagree (`INC + EXC`) or when both are uncertain (`MB + 
 
 ## Color Legend
 
-The same three-color convention introduced in STAGE 2 is used throughout `STAGE3.xlsx` in the three decision columns (Reviewer 1, Reviewer 2, Final Opinion after discussion).
+The same three-color convention introduced in STAGE 2 is used throughout `STAGE3.xlsx` in the three decision columns (Reviewer 1, Reviewer 2, Final Opinion after discussion). In these three columns, red cells also contain the code of the exclusion criterion applied (e.g., `EX9`); yellow and green cells have no exclusion criterion and are left empty. For the papers excluded by both reviewers, the criterion shown in the Reviewer 2 column is the one of the final decision.
 
 | Color | Label | Meaning | Action (from Final Opinion) |
 |-------|-------|---------|------|
@@ -74,7 +74,7 @@ The table below summarizes the number of papers assigned to each label by each r
 
 | File | Description |
 |------|-------------|
-| `STAGE3.xlsx` | Screening results, with three color-coded decision columns: `Title and Abstract Filtering Reviewer 1`, `Title and Abstract Reviewer 2`, and `Final Opinion after discussion`. |
+| `STAGE3.xlsx` | Screening results, with three color-coded decision columns, each containing only the code of the applied exclusion criterion: `Title and Abstract Filtering Reviewer 1`, `Title and Abstract Reviewer 2`, and `Final Opinion after discussion`. The free-text motivations written by the reviewers are in two additional columns at the end of the table: `Reviewer 1 rationale` and `Reviewer 2 rationale`. Spelling and grammar errors in these notes were corrected; their content was not changed. |
 
 ## Related Documents
 
