@@ -23,12 +23,12 @@ AND
 
 | Library | Search Date | Raw Results | After Native Filters |
 |---------|-------------|------------:|---------------------:|
-| IEEE Xplore | 2025-07-30 | 2,107 | 1,525 |
+| IEEE Xplore | 2025-07-30 | 2,107 | 1,526 |
 | ACM Digital Library | 2025-07-30 | 441 | 312 |
 | Scopus | 2025-07-30 | 3,769 | 1,672 |
 | Web of Science | 2025-07-30 | 2,332 | 1,673 |
 | ScienceDirect | 2025-08-25 | 2,029 | 181 |
-| **Total** | | **10,678** | **5,363** |
+| **Total** | | **10,678** | **5,364** |
 
 ## Notes
 
@@ -36,4 +36,4 @@ AND
 - The ScienceDirect search was conducted on a later date (August 25, 2025) to ensure comprehensive coverage.
 - The **Raw Results** column reports the number of articles returned by the query with no additional filter.
 - The **After Native Filters** column reports the number of articles after applying the database-native filters described in STAGE 1 (see `../02_Study_Selection/STAGE1/README.md`). These filters implement a subset of the global exclusion criteria — mainly EX1 (years), EX3 (English), and EX6 (computer science subject area), plus EX2 (article type) where supported (ScienceDirect).
-- The 5,363 articles obtained after native filters constitute the input of STAGE 1 / STAGE 2 of the study selection pipeline.
+- The 5,364 articles obtained after native filters constitute the input of STAGE 1 / STAGE 2 of the study selection pipeline.

@@ -6,8 +6,8 @@ This folder documents the complete **five-stage study selection process** that n
 
 | Stage | Description | Criteria Applied | Before | After |
 |-------|-------------|-----------------|--------|-------|
-| STAGE 1 | Automatic filtering in digital libraries | EX1, EX2, EX3, EX6 | 10,678 | 5,363 |
-| STAGE 2 | Semi-automatic filtering (consolidation, deduplication) | EX2, EX3, EX5, EX6, EX7 | 5,363 | 637 |
+| STAGE 1 | Automatic filtering in digital libraries | EX1, EX2, EX3, EX6 | 10,678 | 5,364 |
+| STAGE 2 | Semi-automatic filtering (consolidation, deduplication) | EX2, EX3, EX5, EX6, EX7 | 5,364 | 637 |
 | STAGE 3 | Title, abstract, and introduction screening | EX2–EX9 | 637 | 144 |
 | STAGE 4 | Full-text analysis | EX1–EX10 | 144 | 11 (+ 4 seeds) |
 | STAGE 5 | Forward and backward snowballing | All criteria | 838 candidates | 11 + 8 = **19** |

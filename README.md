@@ -28,9 +28,9 @@ SLR_Database/
 │
 ├── 02_Study_Selection/                    # Complete five-stage study selection process
 │   ├── README.md
-│   ├── STAGE1/                            # Automatic filtering in digital libraries (10,678 → 5,363)
+│   ├── STAGE1/                            # Automatic filtering in digital libraries (10,678 → 5,364)
 │   │   └── README.md
-│   ├── STAGE2/                            # Semi-automatic deduplication and consolidation (5,363 → 637)
+│   ├── STAGE2/                            # Semi-automatic deduplication and consolidation (5,364 → 637)
 │   │   └── README.md
 │   ├── STAGE3/                            # Title, abstract, and introduction screening (637 → 144)
 │   │   └── README.md
@@ -60,8 +60,8 @@ The study selection followed a five-stage filtering procedure:
 
 | Stage | Description | Criteria | Articles Before | Articles After |
 |-------|-------------|----------|-----------------|----------------|
-| STAGE 1 | Automatic filtering in digital libraries | EX1, EX2, EX3, EX6 | 10,678 | 5,363 |
-| STAGE 2 | Semi-automatic filtering (consolidation, deduplication) | EX2, EX3, EX5, EX6, EX7 | 5,363 | 637 |
+| STAGE 1 | Automatic filtering in digital libraries | EX1, EX2, EX3, EX6 | 10,678 | 5,364 |
+| STAGE 2 | Semi-automatic filtering (consolidation, deduplication) | EX2, EX3, EX5, EX6, EX7 | 5,364 | 637 |
 | STAGE 3 | Title, abstract, and introduction screening | EX2–EX9 | 637 | 144 |
 | STAGE 4 | Full-text analysis | All criteria | 144 | 11 |
 | STAGE 5 | Forward and backward snowballing | All criteria | 838 candidates | 11 + 8 = **19** |
