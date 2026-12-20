@@ -91,10 +91,10 @@ The data extraction form comprises **44 parameters** organized into **6 colour-c
 | Group | Addressed RQ | Parameters |
 |-------|-------------|------------|
 | General Paper Information | — | Year, Author, Title, Database, DOI, Venue |
-| Virtualization Dimensions | RQ1 | Virtualized resource, Partitioned resource, VL origin, VL category, VL deployment, Guest interface approach, Guest privilege model |
-| Targeted HW Platforms | RQ2 | Instruction-set architecture, Processor model, Clock frequency, Processor configuration, Privilege levels, Memory HW protection mechanisms, Additional HW protection mechanisms, SW protection mechanisms |
+| Virtualization Dimensions | RQ1 | Virtualized Resources, Partitioned Resources, VL Origin, VL Category, VL Deployment, Tenant Interface Approach, Tenant Privilege Model |
+| Targeted HW Platforms | RQ2 | Instruction-set architecture, Processor model, Clock frequency, Processor configuration, Privilege levels, HW memory protection mechanisms, Additional HW protection mechanisms, SW protection mechanisms |
 | Virtualization Implementation | RQ3 | Tenant scheduling, Tenant privilege interface, Exception handling, Interrupt handling, I/O access method, I/O sharing |
-| Virtualization Configuration and Management | RQ4 | Tenant creation, Tenant configuration, Boot sequence, Max tenants, Service API, Task scheduling, Tenant shared memory, Tenant communication, Protection management |
+| Virtualization Management | RQ4 | Tenant creation, Tenant configuration, Boot sequence, Max tenants, Service API, Task scheduling, Tenant shared memory, Tenant communication, Protection management |
 | Performance Impact | RQ5 | General execution time overhead, Context switch overhead, Hypercall overhead, Interrupt handling overhead, I/O access overhead, HW resource overhead, Power overhead, Memory footprint |
 
 ---
@@ -132,20 +132,20 @@ AND
 | 2 | Zuepke et al. | 2015 | AUTOBEST: A United AUTOSAR-OS and ARINC 653 Kernel |
 | 3 | Kohn et al. | 2017 | Timing Analysis for Hypervisor-Based I/O Virtualization in Safety-Related Automotive Systems |
 | 4 | Pan et al. | 2018 | Predictable Virtualization on Memory Protection Unit-Based Microcontrollers |
-| 5 | Rajan et al. | 2018 | Hypervisor for Consolidating Real-Time Automotive Control Units |
-| 6 | Jiang et al. | 2019 | BlueIO: A Scalable Real-Time Hardware I/O Virtualization System |
-| 7 | Jiang et al. | 2019 | MCS-IOV: Real-Time I/O Virtualization for Mixed-Criticality Systems |
-| 8 | Pan et al. | 2019 | MxU: Towards Predictable, Flexible, and Efficient Memory Access Control |
+| 5 | Rajan et al. | 2018 | Hypervisor for Consolidating Real-Time Automotive Control Units: Its Procedure, Implications and Hidden Pitfalls |
+| 6 | Jiang et al. | 2019 | MCS-IOV: Real-Time I/O Virtualization for Mixed-Criticality Systems |
+| 7 | Jiang et al. | 2019 | BlueIO: A Scalable Real-Time HW I/O Virtualization System for Many-Core Embedded Systems |
+| 8 | Pan et al. | 2019 | MxU: Towards Predictable, Flexible, and Efficient Memory Access Control for the Secure IoT |
 | 9 | Pinto et al. | 2019 | Virtualization on TrustZone-Enabled Microcontrollers? Voilà! |
-| 10 | Dasari et al. | 2020 | Applying Reservation-Based Scheduling to a μC-Based Hypervisor |
+| 10 | Dasari et al. | 2020 | Applying Reservation-Based Scheduling to a μC-Based Hypervisor: An Industrial Case Study |
 | 11 | Li et al. | 2022 | iSotEE: A Hypervisor Middleware for IoT-Enabled Resource-Constrained Reliable Systems |
 | 12 | Pan et al. | 2022 | SBIs: Application Access to Safe, Baremetal Interrupt Latencies |
 | 13 | Jiang et al. | 2023 | Towards Hard Real-Time and Energy-Efficient Virtualization for Manycore Embedded Systems |
 | 14 | Barletta et al. | 2024 | Integrating Containers and Partitioning Hypervisors for Dependable Real-Time Industrial Clouds |
-| 15 | Ottaviano et al. | 2024 | The Omnivisor: A Real-Time Static Partitioning Hypervisor Extension |
+| 15 | Ottaviano et al. | 2024 | The Omnivisor: A Real-Time Static Partitioning Hypervisor Extension for Heterogeneous Core Virtualization over MPSoCs |
 | 16 | Fazzini et al. | 2025 | Multi-Context Execution on a RISC-V Core for Mixed-Criticality Systems |
 | 17 | Li et al. | 2025 | FVM: Practical Feather-Weight Virtualization on Commodity Microcontrollers |
-| 18 | Rivera | 2025 | HiRTOS: A Multi-core RTOS Written in SPARK Ada |
+| 18 | Rivera | 2025 | HiRTOS: A Multi-Core RTOS Written in SPARK Ada |
 | 19 | Seidler et al. | 2025 | Wasm-IO: Enabling Low-Level Device Interaction in WebAssembly for Industry Automation |
 
 ---
@@ -205,7 +205,7 @@ No manual journal-by-journal hand searching was performed: all candidate article
 Forward and backward snowballing, as recommended by Wohlin's guidelines, were performed in STAGE 5 starting from **15 seed papers** (the 11 primary studies identified in STAGE 4 plus 4 additional papers flagged as "kept for snowballing" in STAGE 4.2):
 
 - **Backward snowballing** — inspection of the reference lists of each seed paper, to identify relevant older papers cited by the seeds.
-- **Forward snowballing** — inspection of the papers citing each seed (via Google Scholar, Scopus, IEEE Xplore, Web of Science), to identify relevant newer papers that cite the seeds.
+- **Forward snowballing** — inspection of the papers citing each seed (via Google Scholar), to identify relevant newer papers that cite the seeds.
 
 The snowballing process, performed in January 2026 and applying the same publication window (2015–August 2025), produced 838 raw candidates (670 unique titles after deduplication), from which 8 additional primary studies were identified. Details are reported in `02_Study_Selection/STAGE5/README.md`.
 
@@ -213,27 +213,27 @@ The snowballing process, performed in January 2026 and applying the same publica
 
 | Code | Description |
 |------|-------------|
-| **IN1** | Research articles published between 2015 and August 2025 |
-| **IN2** |  Research articles published in peer-reviewed journals and conference proceedings |
-| **IN3** | Research articles presenting primary studies (i.e., original empirical research reporting first-hand data) |
-| **IN4** |  Research articles with full text available (i.e., not limited to title and abstract) |
-| **IN5** | Research articles written in English |
-| **IN6** | Research articles focusing on the implementation of virtualization in microcontroller-based mixed-criticality systems|
-| **IN7** |  Research articles focusing on the management of virtualization in microcontroller-based mixed-criticality systems |
+| **IN1** | Research articles published between 2015 and August 2025. |
+| **IN2** | Research articles published in peer-reviewed journals and conference proceedings. |
+| **IN3** | Research articles presenting primary studies (i.e., original empirical research reporting first-hand data). |
+| **IN4** | Research articles with full-text available (i.e., not limited to title and abstract). |
+| **IN5** | Research articles written in English. |
+| **IN6** | Research articles focusing on virtualization implementation in MCU-based mixed-criticality systems. |
+| **IN7** | Research articles focusing on virtualization management in MCU-based mixed-criticality systems. |
 
 ## Exclusion Criteria
 
 | Code | Description |
 |------|-------------|
-| **EX1** |Research articles published before 2015 or after August 2025 |
-| **EX2** | Research articles of the following types: secondary studies (e.g., surveys, reviews, systematic literature reviews, systematizations of knowledge), tutorials, editorials, dissertations, technical reports, posters, and non-peer-reviewed articles.|
-| **EX3** | Not written in English |
-| **EX4** | Research articles whose full text is neither available nor obtainable after a request to the authors. |
-| **EX5** | Duplicate research articles|
-| **EX6** | Research articles not classified within the Computer Science subject area according to the indexing provided by the selected digital libraries |
-| **EX7** | Research articles that do not address virtualization in the context of microcontroller-based mixed-criticality systems |
-| **EX8** | Research articles not focusing on virtualization|
-| **EX9** | Research articles not focusing on microcontroller-based systems. |
+| **EX1** | Research articles published before 2015 or after August 2025. |
+| **EX2** | Research articles of the following types: secondary studies (e.g., surveys, reviews, systematic literature reviews, systematizations of knowledge), tutorials, editorials, dissertations, technical reports, posters, and non-peer-reviewed articles. |
+| **EX3** | Research articles not written in English. |
+| **EX4** | Research articles whose full-text is neither available nor obtainable after a request to the authors. |
+| **EX5** | Duplicate research articles. |
+| **EX6** | Research articles not classified within the Computer Science subject area according to the indexing provided by the selected digital libraries. |
+| **EX7** | Research articles that do not address virtualization in the context of MCU-based mixed-criticality systems. |
+| **EX8** | Research articles not focusing on virtualization. |
+| **EX9** | Research articles not focusing on MCU-based systems. |
 | **EX10** | Research articles not focusing on mixed-criticality systems. |
 
 ## Data Extraction
@@ -241,10 +241,10 @@ The snowballing process, performed in January 2026 and applying the same publica
 A dedicated data-extraction form was designed to systematically record the information needed to answer the five research questions. The form is implemented as an electronic spreadsheet (`04_Data Extraction/Data_Extraction_Form.xlsx`) and defines **44 parameters**, organised into **6 thematic colour-coded groups**:
 
 1. **General Paper Information** (—) — 6 parameters: Year, Author, Title, Database, DOI, Venue.
-2. **Virtualization Dimensions** (RQ1) — 7 parameters: Virtualized resource, Partitioned resource, VL origin, VL category, VL deployment, Guest interface approach, Guest privilege model.
-3. **Targeted HW Platforms** (RQ2) — 8 parameters: Instruction-set architecture, Processor model, Clock frequency, Processor configuration, Privilege levels, Memory HW protection mechanisms, Additional HW protection mechanisms, SW protection mechanisms.
+2. **Virtualization Dimensions** (RQ1) — 7 parameters: Virtualized Resources, Partitioned Resources, VL Origin, VL Category, VL Deployment, Tenant Interface Approach, Tenant Privilege Model.
+3. **Targeted HW Platforms** (RQ2) — 8 parameters: Instruction-set architecture, Processor model, Clock frequency, Processor configuration, Privilege levels, HW memory protection mechanisms, Additional HW protection mechanisms, SW protection mechanisms.
 4. **Virtualization Implementation** (RQ3) — 6 parameters: Tenant scheduling, Tenant privilege interface, Exception handling, Interrupt handling, I/O access method, I/O sharing.
-5. **Virtualization Configuration and Management** (RQ4) — 9 parameters: Tenant creation, Tenant configuration, Boot sequence, Max tenants, Service API, Task scheduling, Tenant shared memory, Tenant communication, Protection management.
+5. **Virtualization Management** (RQ4) — 9 parameters: Tenant creation, Tenant configuration, Boot sequence, Max tenants, Service API, Task scheduling, Tenant shared memory, Tenant communication, Protection management.
 6. **Performance Impact** (RQ5) — 8 parameters: General execution time overhead, Context switch overhead, Hypercall overhead, Interrupt handling overhead, I/O access overhead, HW resource overhead, Power overhead, Memory footprint.
 
 Data extraction was performed **independently by two reviewers** (Leonardo Fazzini and Giacomo Valente) reading the full text of each of the 19 primary studies. Disagreements were resolved through discussion until consensus was reached; in cases of persistent disagreement, a third reviewer (Luigi Pomante) was consulted. A single completed row per paper is reported in the final extraction table (`04_Data Extraction/Extracted_Data.xlsx`).
@@ -254,11 +254,11 @@ Data extraction was performed **independently by two reviewers** (Leonardo Fazzi
 All included research articles are peer-reviewed (IN2), so the quality assessment is **qualitative**: it supports the interpretation of the findings and is **not used to exclude** research articles. Each of the 19 primary studies was examined against four criteria, each marked as satisfied (✓) or not satisfied (—):
 
 - **QA1** — clarity of the description of the virtualization solution;
-- **QA2** — experimental validation of a prototype on real HW or FPGA;
+- **QA2** — experimental validation of a prototype on off-the-shelf HW or on an FPGA;
 - **QA3** — transparency of the performance evaluation, i.e., metrics, baseline, experimental setup, number of repetitions, and worst-case or dispersion values;
 - **QA4** — explicit discussion of limitations and assumptions.
 
-The outcome for each study is reported in `04_Data Extraction/Quality_Assessment.xlsx`. Overall, 18 of the 19 studies satisfy QA1, 18 satisfy QA2 (validation on real HW or FPGA), 11 satisfy QA3 (fully documented performance evaluation), and 16 satisfy QA4. This heterogeneity is taken into account in the interpretation of the RQ5 findings.
+The outcome for each study is reported in `04_Data Extraction/Quality_Assessment.xlsx`. Overall, 18 of the 19 studies satisfy QA1, 18 satisfy QA2 (validation on off-the-shelf HW or on an FPGA), 11 satisfy QA3 (fully documented performance evaluation), and 16 satisfy QA4. This heterogeneity is taken into account in the interpretation of the RQ5 findings.
 
 ## Data Synthesis
 
@@ -278,7 +278,7 @@ The extracted data were analysed and summarised through **descriptive analysis**
 |------|-------------|-------------|
 | **DATABASE SEARCH** | Search in selected databases | LF |
 | **STAGE 1** | Automatic filtering on the selected digital libraries | LF |
-| **STAGE 2** | Semi-automatic consolidation and deduplication of the results | LF, with a verification of all the decisions by GV (disagreements resolved through discussion) |
+| **STAGE 2** | Semi-automatic consolidation and deduplication of the results | LF, GV (independent evaluations; disagreements resolved through discussion) |
 | **STAGE 3** | Screening of title, abstract, and introduction against EX2–EX9 | LF, GV |
 | **STAGE 4** | Full-text analysis against EX1–EX10 (including EX10 keyword pre-screening) | LF, GV |
 | **STAGE 5** | Forward and backward snowballing + full-text analysis of candidates | LF, GV |
@@ -286,7 +286,7 @@ The extracted data were analysed and summarised through **descriptive analysis**
 | **Data Extraction** | Extraction of the 44 parameters from the 19 included primary studies | LF, GV; LP as third reviewer, consulted in case of persistent disagreement |
 | **Data Synthesis** | Aggregation, classification, and narrative synthesis of the extracted data | LF, GV, FC, LP, TDM |
 
-In STAGE 3, STAGE 4 and STAGE 5 the two reviewers worked independently, and disagreements were resolved through discussion. In STAGE 2 the second reviewer verified the decisions of the first one, so that stage does not provide an independent agreement measure (see `02_Study_Selection/STAGE2/README.md`).
+In STAGE 2, STAGE 3, STAGE 4 and STAGE 5 the two reviewers worked independently, and disagreements were resolved through discussion.
 
 ## References
 

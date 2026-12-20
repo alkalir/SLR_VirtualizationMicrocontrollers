@@ -22,7 +22,7 @@ The process is split into **two sub-steps**:
 
 ### STAGE 2.2 — Exclusion breakdown
 
-Each row in `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` is classified by the `Additional Manual filtering` column and color-coded. The breakdown of the 2,747 articles excluded in this sub-step is the following:
+Each row in `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` is color-coded, and the cell of an excluded article reports the code of the exclusion criterion applied. The breakdown of the 2,747 articles excluded in this sub-step (Final Opinion after discussion) is the following:
 
 | Exclusion Criterion | Meaning | Papers excluded |
 |---------------------|---------|----------------:|
@@ -34,38 +34,42 @@ Each row in `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` is classified by the `Additional
 
 EX3 (non-English articles) was also checked in this sub-step, but no article was excluded because of it.
 
-## Reviewers and verification
+## Two-reviewer process
 
-STAGE 2 was performed by one reviewer (LF). All the decisions were then verified by a second reviewer (GV), and the disagreements were resolved through discussion. The second reviewer saw the decisions of the first one, so this verification is not an independent second screening and no inter-rater agreement is computed for this stage.
+Each article was independently evaluated by two reviewers: Reviewer 1 is Leonardo Fazzini (LF) and Reviewer 2 is Giacomo Valente (GV). Their decisions are reported in the `Reviewer 1` and `Reviewer 2` columns of `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx`, and the outcome of the discussion in the `Final Opinion after discussion` column. A reviewer excluded an article only when certain that it met an exclusion criterion; in any doubtful case the article was marked as borderline (yellow) and kept for STAGE 3.
 
-This choice is justified by the nature of the criteria applied:
+The two reviewers disagreed on 20 articles: Reviewer 1 marked them as borderline and Reviewer 2 excluded them for EX7. After discussion they were kept as borderline. Since the articles kept are the same as those of Reviewer 1, the 637 articles that proceed to STAGE 3 do not change.
 
-- **EX2, EX3, EX5 and EX6** rely on information available in the metadata (document type, language, duplicate records, subject area as indexed by the digital libraries), with little room for interpretation.
-- **EX7** requires a judgement, and it was applied conservatively: an article was excluded only if it clearly does not address any aspect of the SLR topic. Every doubtful case was kept and marked as borderline (yellow), 134 articles in total.
-- All the 637 articles that survived STAGE 2, including the borderline ones, were screened again in STAGE 3 by two independent reviewers.
+| Evaluation | 🔴 Excluded (Red) | 🟡 Borderline (Yellow) | 🟢 Kept (Green) | Total |
+|------------|-----------------:|----------------------:|----------------:|------:|
+| Reviewer 1 | 2,747 | 134 | 503 | 3,384 |
+| Reviewer 2 | 2,767 | 114 | 503 | 3,384 |
+| **Final Opinion after discussion** | **2,747** | **134** | **503** | **3,384** |
 
-The residual risk is that an article wrongly excluded at STAGE 2 (red) is not recovered by the later stages. This limitation is discussed in the Threats to Validity of the paper.
+## Agreement between the reviewers
+
+The agreement between the two reviewers on the independent evaluations (`Reviewer 1` and `Reviewer 2` columns, before the discussion), measured with Cohen's kappa on three categories (excluded, maybe, included), is **0.98**, with an observed agreement of 99.4% (3,364 of 3,384 articles). Restricted to the 2,385 articles on which EX7 was applied, the kappa is 0.98 and the observed agreement 99.2% (2,365 of 2,385). By the Landis and Koch scale, this corresponds to almost perfect agreement.
 
 ## Color Legend
 
 Starting from STAGE 2.2, each row is highlighted with a background color that encodes the decision taken during the manual review. The same convention is used throughout the later stages of the selection pipeline.
 
-| Color | Meaning | Action | Count in STAGE 2.2 |
+| Color | Meaning | Action | Count (Final Opinion) |
 |-------|---------|--------|-------------------:|
 | 🟢 **Green** | **Included** — the paper clearly passes the criteria of this stage and proceeds to the next one | Keep → STAGE 3 | 503 |
 | 🟡 **Yellow** | **Borderline (included with doubt)** — the paper could potentially be excluded (most often for EX7) but the decision is postponed to the next stages | Keep → STAGE 3 (flagged for re-evaluation) | 134 |
-| 🔴 **Red** | **Excluded** — the paper is excluded at this stage based on one of the applied exclusion criteria (EX2, EX5, EX6, EX7); the specific criterion is reported in the `Additional Manual filtering` column | Discard | 2,747 |
+| 🔴 **Red** | **Excluded** — the paper is excluded at this stage based on one of the applied exclusion criteria (EX2, EX5, EX6, EX7); the specific criterion is reported in the cell | Discard | 2,747 |
 
 **Green + Yellow** rows constitute the set of papers that proceed to **STAGE 3** (title, abstract, and introduction screening).
 
-The same decision is also written in plain text in the last column of `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` (`Decision`): *Kept* (green), *Maybe* (yellow), *Excluded* (red).
+As in STAGE 3, in the `Reviewer 1`, `Reviewer 2` and `Final Opinion after discussion` columns the red cells contain the code of the exclusion criterion applied (EX2, EX5, EX6 or EX7), whereas the yellow and green cells are left empty.
 
 ## Contents
 
 | File | Description |
 |------|-------------|
 | `STAGE2_1_EX5.xlsx` | Automatic deduplication results — all 3,384 articles that survived the DOI/title-based deduplication (EX5) |
-| `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` | Manual filtering results — consolidated list with `Additional Manual filtering` column, color coding (green/yellow/red) and a textual `Decision` column (Kept/Maybe/Excluded) |
+| `STAGE2_2_EX2_EX3_EX5_EX6_EX7.xlsx` | Manual filtering results — consolidated list with the independent decisions of Reviewer 1 (LF) and Reviewer 2 (GV) and the `Final Opinion after discussion`, all color-coded (green/yellow/red); the red cells report the code of the exclusion criterion applied |
 
 ## Related Documents
 

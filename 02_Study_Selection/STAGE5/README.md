@@ -14,7 +14,7 @@ STAGE 5 applies **forward and backward snowballing** (performed in January 2026,
 For each seed paper, two activities are performed:
 
 - **Backward snowballing** — inspecting the reference list of the seed and adding referenced papers that are potentially relevant to the candidate pool.
-- **Forward snowballing** — inspecting the papers that cite the seed (via Google Scholar / Scopus / IEEE / Web of Science citation indexes) and adding citing papers that are potentially relevant to the candidate pool.
+- **Forward snowballing** — inspecting the papers that cite the seed (via Google Scholar) and adding citing papers that are potentially relevant to the candidate pool.
 
 The resulting candidate papers are then filtered through a three-step process conceptually mirroring STAGE 3 + STAGE 4:
 

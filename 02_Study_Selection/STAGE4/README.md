@@ -6,7 +6,7 @@
 
 ## Description
 
-STAGE 4 consists of a comprehensive full-text analysis of the candidate articles against the **full set of exclusion criteria EX1–EX10**, with particular focus on **EX10 — "Does not address mixed-criticality aspects"**, which is applied here for the first time in the selection pipeline.
+STAGE 4 consists of a comprehensive full-text analysis of the candidate articles against the **full set of exclusion criteria EX1–EX10**, with particular focus on **EX10 — "Research articles not focusing on mixed-criticality systems"**, which is applied here for the first time in the selection pipeline.
 
 The process is divided into two sub-steps, both performed by two reviewers (Reviewer 1, Leonardo Fazzini, and Reviewer 2, Giacomo Valente) working independently and reconciling disagreements through discussion, as described in the SR Protocol section of the main [`../../README.md`](../../README.md).
 
@@ -102,7 +102,7 @@ The notes below were agreed by the reviewers during STAGE 4 and guided the inclu
 
 Scheduling can be interpreted as a virtualization management mechanism, since it enables temporal isolation among tasks.
 
-At STAGE 4 we include all the papers that discuss scheduling algorithms for microcontroller-based systems. All the papers for which it is not clear whether the scheduling is for microcontroller-based systems are included until it is clear whether the scheduling is implemented in MCUs.
+At STAGE 4 we include all the papers that discuss scheduling algorithms for microcontroller-based systems. All the papers for which it is not clear whether the scheduling is for microcontroller-based systems are included until it is clear whether the scheduling is implemented in MCUs. Papers that match EX10 (not focusing on mixed-criticality systems), according to the keyword rule, are excluded anyway.
 
 ### NOTE2 – Papers not about mixed-criticality (MC) applications
 
@@ -110,7 +110,7 @@ Many papers propose virtualization mechanisms (implementation or management) for
 
 ### NOTE3 – Security solutions
 
-Many papers discuss security solutions. At STAGE 4 we keep all the papers that define mechanisms for the implementation or management of virtualization in MCUs.
+Many papers discuss security solutions. At STAGE 4 we keep all the papers that define mechanisms for the implementation or management of virtualization in MCUs. Papers that match EX10 (not focusing on mixed-criticality systems), according to the keyword rule, are excluded anyway.
 
 ### NOTE4 – Type of virtualization of interest: the case of portability
 

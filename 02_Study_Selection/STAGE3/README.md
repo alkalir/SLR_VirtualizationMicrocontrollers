@@ -10,14 +10,14 @@ STAGE 3 consists of a manual screening in which each paper is evaluated by readi
 
 ### Exclusion criteria applied at this stage
 
-- **EX2** (article type): research articles of the following types: secondary studies (surveys, reviews, systematic reviews, systematization of knowledge), tutorials, editorials, newsletters, dissertations, technical reports, posters, and other non-peer-reviewed articles.
+- **EX2** (article type): research articles of the following types: secondary studies (surveys, reviews, systematic reviews, systematization of knowledge), tutorials, editorials, dissertations, technical reports, posters, and other non-peer-reviewed articles.
 - **EX3** (English): non-English articles.
-- **EX4** (full text): articles whose full text is neither available nor obtainable after a precise request to the authors.
+- **EX4** (full text): articles whose full text is neither available nor obtainable after a request to the authors.
 - **EX5** (duplicates): residual duplicates missed by the automatic deduplication in STAGE 2.
 - **EX6** (no CS): articles outside the computer science subject area that were not caught in STAGE 1/2.
 - **EX7** (out of the SLR topic): articles that do not address virtualization in the context of MCU-based mixed-criticality systems. This is the criterion most frequently reported in the `Final Opinion after discussion` column.
 - **EX8** (no virtualization): articles that do not focus on virtualization, in terms of implementation or management.
-- **EX9** (no microcontroller-based systems): articles that do not focus on microcontroller-based systems.
+- **EX9** (no microcontroller-based systems): articles that do not focus on MCU-based systems.
 
 ## Two-reviewer process
 

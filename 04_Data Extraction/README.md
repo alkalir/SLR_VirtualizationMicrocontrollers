@@ -31,10 +31,10 @@ The 44 parameters are organised into 6 groups, following Table *Data extraction 
 | # | Group | Colour | RQ | #Params | Parameters |
 |--:|-------|--------|----|--------:|------------|
 | 1 | **General Paper Information** | 🔵 Blue (`4472C4`) | — | 6 | Year; Author; Title; Database; DOI; Venue |
-| 2 | **Virtualization Dimensions** | 🟢 Green (`70AD47`) | RQ1 | 7 | Virtualized resource; Partitioned resource; VL origin; VL category; VL deployment; Guest interface approach; Guest privilege model |
-| 3 | **Targeted HW Platforms** | 🟠 Orange (`ED7D31`) | RQ2 | 8 | Instruction-set architecture; Processor model; Clock frequency; Processor configuration; Privilege levels; Memory HW protection mechanisms; Additional HW protection mechanisms; SW protection mechanisms |
+| 2 | **Virtualization Dimensions** | 🟢 Green (`70AD47`) | RQ1 | 7 | Virtualized Resources; Partitioned Resources; VL Origin; VL Category; VL Deployment; Tenant Interface Approach; Tenant Privilege Model |
+| 3 | **Targeted HW Platforms** | 🟠 Orange (`ED7D31`) | RQ2 | 8 | Instruction-set architecture; Processor model; Clock frequency; Processor configuration; Privilege levels; HW memory protection mechanisms; Additional HW protection mechanisms; SW protection mechanisms |
 | 4 | **Virtualization Implementation** | 🟣 Purple (`7030A0`) | RQ3 | 6 | Tenant scheduling; Tenant privilege interface; Exception handling; Interrupt handling; I/O access method; I/O sharing |
-| 5 | **Virtualization Configuration and Management** | 🩵 Cyan (`00B0F0`) | RQ4 | 9 | Tenant creation; Tenant configuration; Boot sequence; Max tenants; Service API; Task scheduling; Tenant shared memory; Tenant communication; Protection management |
+| 5 | **Virtualization Management** | 🩵 Cyan (`00B0F0`) | RQ4 | 9 | Tenant creation; Tenant configuration; Boot sequence; Max tenants; Service API; Task scheduling; Tenant shared memory; Tenant communication; Protection management |
 | 6 | **Performance Impact** | ⬜ Gray (`7F7F7F`) | RQ5 | 8 | General execution time overhead; Context switch overhead; Hypercall overhead; Interrupt handling overhead; I/O access overhead; HW resource overhead; Power overhead; Memory footprint |
 | | **Total** | | | **44** | |
 
@@ -55,20 +55,20 @@ The 19 primary studies extracted in `Extracted_Data.xlsx` are the ones identifie
 2. AUTOBEST: A United AUTOSAR-OS and ARINC 653 Kernel (2015)
 3. Timing Analysis for Hypervisor-Based I/O Virtualization in Safety-Related Automotive Systems (2017)
 4. Predictable Virtualization on Memory Protection Unit-Based Microcontrollers (2018)
-5. Hypervisor for Consolidating Real-Time Automotive Control Units (2018)
-6. Virtualization on TrustZone-Enabled Microcontrollers? Voilà! (2019)
-7. BlueIO: A Scalable Real-Time Hardware I/O Virtualization System for Many-Core Embedded Systems (2019)
-8. MCS-IOV: Real-Time I/O Virtualization for Mixed-Criticality Systems (2019)
-9. MxU: Towards Predictable, Flexible, and Efficient Memory Access Control (2019)
-10. Applying Reservation-Based Scheduling to a μC-Based Hypervisor (2020)
+5. Hypervisor for Consolidating Real-Time Automotive Control Units: Its Procedure, Implications and Hidden Pitfalls (2018)
+6. MCS-IOV: Real-Time I/O Virtualization for Mixed-Criticality Systems (2019)
+7. BlueIO: A Scalable Real-Time HW I/O Virtualization System for Many-Core Embedded Systems (2019)
+8. MxU: Towards Predictable, Flexible, and Efficient Memory Access Control for the Secure IoT (2019)
+9. Virtualization on TrustZone-Enabled Microcontrollers? Voilà! (2019)
+10. Applying Reservation-Based Scheduling to a μC-Based Hypervisor: An Industrial Case Study (2020)
 11. iSotEE: A Hypervisor Middleware for IoT-Enabled Resource-Constrained Reliable Systems (2022)
 12. SBIs: Application Access to Safe, Baremetal Interrupt Latencies (2022)
 13. Towards Hard Real-Time and Energy-Efficient Virtualization for Manycore Embedded Systems (2023)
 14. Integrating Containers and Partitioning Hypervisors for Dependable Real-Time Industrial Clouds (2024)
-15. The Omnivisor: A Real-Time Static Partitioning Hypervisor Extension (2024)
+15. The Omnivisor: A Real-Time Static Partitioning Hypervisor Extension for Heterogeneous Core Virtualization over MPSoCs (2024)
 16. Multi-Context Execution on a RISC-V Core for Mixed-Criticality Systems (2025)
 17. FVM: Practical Feather-Weight Virtualization on Commodity Microcontrollers (2025)
-18. HiRTOS: A Multi-core RTOS Written in SPARK Ada (2025)
+18. HiRTOS: A Multi-Core RTOS Written in SPARK Ada (2025)
 19. Wasm-IO: Enabling Low-Level Device Interaction in WebAssembly for Industry Automation (2025)
 
 The list of the 19 papers, with their DOI, is in `../03_Included_PaPers/`. The full texts are not included in this repository.
